@@ -85,7 +85,7 @@ def render_svg(calendar: dict) -> str:
     top = 55
     week_count = len(weeks)
     width = left + week_count * step + 20
-    height = 176
+    height = 200
     grid_bottom = top + 7 * step - gap
     total = f"{calendar['totalContributions']:,}"
 
