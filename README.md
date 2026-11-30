@@ -160,12 +160,8 @@ I care about the engineering that makes intelligent applications dependable: dur
 
 <p align="center">
   <a href="https://github.com/Amrit-04">
-    <img src="https://img.shields.io/badge/Explore_GitHub_Profile-7AA2F7?style=for-the-badge&logo=github&logoColor=white&labelColor=161B2D" alt="Explore GitHub profile" />
+    <img src="https://raw.githubusercontent.com/Amrit-04/Amrit-04/main/assets/github-activity.svg" width="100%" alt="GitHub contribution activity for Amrit-04" />
   </a>
-</p>
-
-<p align="center">
-  <sub>For live contribution history, repositories, commit activity, and language statistics, visit my GitHub profile directly.</sub>
 </p>
 
 ---
