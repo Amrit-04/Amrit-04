@@ -1,4 +1,5 @@
- <p align="center">
+
+<p align="center">
   <a href="https://github.com/Amrit-04">
     <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0B0F19,55:1F2335,100:7AA2F7&height=220&section=header&text=Amriteshkumar%20Yadav&fontSize=68&fontColor=C0CAF5&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Systems%20%C2%B7%20Backend%20Infrastructure%20%C2%B7%20Developer%20Tooling&descSize=19&descAlignY=64" width="100%" alt="Amriteshkumar Yadav" />
   </a>
@@ -19,7 +20,7 @@
 
 <p align="center">
   <a href="https://ieeexplore.ieee.org/document/11518869">
-    <img src="https://img.shields.io/badge/IEEE_RMKMATE-2026_publication-7AA2F7?style=for-the-badge&logo=ieee&logoColor=white&labelColor=161B2D" alt="Read my IEEE RMKMATE 2026 publication" />
+    <img src="https://img.shields.io/badge/IEEE_RMKMATE-2026_publication-7AA2F7?style=for-the-badge&logo=ieee&logoColor=white&labelColor=161B2D" alt="IEEE RMKMATE 2026 publication" />
   </a>
   <img src="https://img.shields.io/badge/7%2C891.5_peak_consume_EPS-measured-BB9AF7?style=for-the-badge&labelColor=161B2D" alt="7,891.5 peak consume events per second" />
   <img src="https://img.shields.io/badge/900%2C469_valid_events-0_loss%2C_0_duplicates-7DCFFF?style=for-the-badge&labelColor=161B2D" alt="900,469 valid events with zero loss or duplicates" />
@@ -124,7 +125,7 @@ I care about the engineering that makes intelligent applications dependable: dur
       <sub><b>Experiments and engineering</b></sub>
       <p>More experiments, prototypes, and technical explorations across software engineering, AI, infrastructure, and developer tooling.</p>
       <a href="https://github.com/Amrit-04?tab=repositories">
-        <img src="https://img.shields.io/badge/View_All_Repositories-7DCFFF?style=for-the-badge&labelColor=161B2D" alt="View repositories" />
+        <img src="https://img.shields.io/badge/View_All_Repositories-7DCFFF?style=for-the-badge&labelColor=161B2D" alt="View all repositories" />
       </a>
     </td>
   </tr>
@@ -134,14 +135,16 @@ I care about the engineering that makes intelligent applications dependable: dur
 
 | Project | Measurement | Result |
 |---|---|---:|
-| Fault-Tolerant ML Pipeline | Peak Kafka consumer rate | **7,891.5 events/s** |
-| Fault-Tolerant ML Pipeline | Average consumer rate over 310 seconds | **7,116.6 events/s** |
-| Fault-Tolerant ML Pipeline | Chaos-test valid event reconciliation | **900,469 / 900,469** |
-| Fault-Tolerant ML Pipeline | Duplicate rows after chaos test | **0** |
+| LLM Reliability Control Plane | C++ gateway test suite | **9/9 passing** |
+| LLM Reliability Control Plane | Python backend test suite | **45/45 passing** |
+| LLM Reliability Control Plane | WAL materialization throughput | **~50,000 spans/s** |
+| Fault-Tolerant ML Pipeline | Chaos-test event reconciliation | **900,469 / 900,469** |
 | Fault-Tolerant ML Pipeline | Malformed events isolated in DLQ | **44,493 / 44,493** |
 | Neural Query Cost Model | ONNX end-to-end inference p95 | **0.439 ms** |
+| Fly-Magotchi | LIF numerical validation | **Exact spike-raster agreement** |
+| Fly-Magotchi | Simulation CPU overhead | **<5%** |
 
-<sub>These results come from documented local benchmark runs. The pipeline's 10,000 events/s target was not sustained, and peak consume rate is not database write throughput. See the project repositories for methodology and raw results.</sub>
+<sub>Results come from documented local benchmark runs and project tests. Latency and throughput are hardware-dependent. The chaos-test result is separate from the pipeline throughput benchmark. See individual repositories for methodology and raw results.</sub>
 
 ## 🧰 technology stack
 
@@ -157,15 +160,12 @@ I care about the engineering that makes intelligent applications dependable: dur
 
 <p align="center">
   <a href="https://github.com/Amrit-04">
-    <img height="165"
-      src="https://github-readme-stats.vercel.app/api?username=Amrit-04&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0B0F19&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7"
-      alt="GitHub statistics" />
+    <img src="https://img.shields.io/badge/Explore_GitHub_Profile-7AA2F7?style=for-the-badge&logo=github&logoColor=white&labelColor=161B2D" alt="Explore GitHub profile" />
   </a>
-  <a href="https://github.com/Amrit-04">
-    <img height="165"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amrit-04&layout=compact&hide_border=true&langs_count=8&bg_color=0B0F19&title_color=7AA2F7&text_color=C0CAF5"
-      alt="Most used languages" />
-  </a>
+</p>
+
+<p align="center">
+  <sub>For live contribution history, repositories, commit activity, and language statistics, visit my GitHub profile directly.</sub>
 </p>
 
 ---
